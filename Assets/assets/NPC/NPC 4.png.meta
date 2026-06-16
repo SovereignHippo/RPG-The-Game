@@ -1,0 +1,6399 @@
+fileFormatVersion: 2
+guid: 530fbf348a72755459b42883a0477c44
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3967444311440228403
+    second: pokemon assets NPC 4_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcff57e4b6ec0f8c0800000000000000
+      internalID: -3967444311440228403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb4588cf29ccabe428a10cd4cf147587
+      internalID: 1454747167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_2
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ab8f2bfe8d57324bbcc47735f61e9fe
+      internalID: 431940791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_3
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90a11089a99cb6c4eb257c03656d4cd8
+      internalID: 338361647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_4
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55145381e6ab92a4eb3f2c033623c938
+      internalID: -1792553526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_5
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3da33e0ac84f62a4494afd2b716dd4cc
+      internalID: -490230280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69d251cd3ad9ed44987d35bc47f136cb
+      internalID: 29007524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa0d855dab6753940b19df67b92cb47c
+      internalID: 230831274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_8
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a4b4e944643c9a4eadf5a2d6f4ce36f
+      internalID: -1911042303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ccb7e68d4ce9524390fa3ee38afe2e1
+      internalID: -2110992386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_10
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 160e66ac805289c4eb6af0ef13ce3cb4
+      internalID: -1876472542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_11
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 498a524a9cb47634c887d4d2512f3656
+      internalID: 202157620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_12
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 503
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 520451a2e2e4f0c4fa1f57f6005412e6
+      internalID: -820204228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_13
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8f19a1b6c636604db2a3cdb42913c46
+      internalID: -1272884446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_14
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60674649412ffa24b806f918445c1974
+      internalID: 486496129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_15
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 005659a3600f05a4bb0a28f5df7cb426
+      internalID: 1074073100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_16
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3606028aa6f747f4ca014ed5aabb25d8
+      internalID: 896612811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_17
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0182e1ad36474b648829b74b86b23bf4
+      internalID: 1464980603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_18
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3080bb18f1dc8384294b0cd5805ae156
+      internalID: -939574710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_19
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 886bdea2ef173d249ba0fdb2efa1bfda
+      internalID: 693000453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_20
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 645f08cc4f445b3478fe65b20f73dff0
+      internalID: 1305548353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_21
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4edbd1b5932387747ad881d9c3959e64
+      internalID: -996569302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_22
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dac3e0f537512b48a5cdca884899033
+      internalID: 976012677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_23
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26fd2303425d722468513188287b82e9
+      internalID: -1120561086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_24
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0d197a550efd86449a4a2bdebee99dd
+      internalID: 1473625836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_25
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 478
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb77dd6be6e81bb48b43a59192854972
+      internalID: 445131400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_26
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 193fd4684efa06b4e836923099c0a8a1
+      internalID: -1114484746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_27
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59cd100ccd5b68545aa0cb7c89bff13b
+      internalID: 1460853060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_28
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 485e368a1d8112d418c51ceea5bad639
+      internalID: -953424390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_29
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2df67393af55d0d4588ec1f5e76a0283
+      internalID: 1464198767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_30
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bdc72ec8d51e3a4b86bad4c0ea4b34c
+      internalID: -2136124933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_31
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4a6ab94126c7624c8edb303b4527aba
+      internalID: 122406559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_32
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b49fd6698da9bcb4a83658494305f203
+      internalID: 18289561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_33
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8b19b0cadf22e74da184ed5a38d6251
+      internalID: 1338341512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_34
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efa4151f2fa8f8d49b80fa948d594707
+      internalID: 2127998145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_35
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 491301ab149aefb498cc23a93915fec6
+      internalID: 1740749307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_36
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9660e77324e4d6645adeb5fc249357c4
+      internalID: -60715916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_37
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aa6e3d503b7262458f2f875c0b82f1a
+      internalID: -91866415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_38
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baae65fd3ae55204f8c31d7c8f06487a
+      internalID: -1349828337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_39
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8cc722fd7c05d64ba401e5b990b7cd2
+      internalID: -2100619625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_40
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3c88ff865a9171459065d87a16e2894
+      internalID: 1025023575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_41
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed8d2ef85dd75b4ca9d3cf8af894e36
+      internalID: 1135422948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_42
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b78aa84136c76fa40ad8e8ef4bb1893f
+      internalID: -1052770136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_43
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 005b614fde3b34a47aab36ffc92f530c
+      internalID: 1331211466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_44
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cf588bbdee42dd438044a932b210730
+      internalID: 1995775935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_45
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95347d78ba184e643bea16c7eac79bc8
+      internalID: 1177087759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_46
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2cc40de9a9f9f248ba398b4c6991ebc
+      internalID: -1239678114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_47
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9ee15e9068c4404d8b1d56d325fa68e
+      internalID: 1657093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_48
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac7d9bbd03623914cb43328ad634881c
+      internalID: -135176301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_49
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 517153b061d82924ea1687d17056b194
+      internalID: -1995193098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_50
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc26fb9da546ba84494b1857030159df
+      internalID: -1741445651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_51
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2213b730fef42f84ab05d0e1fcdf3ebc
+      internalID: -1180469472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_52
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94637a96afeb25a4baf5ed3218b329b2
+      internalID: 129296905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_53
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af3ed46608e85f5469ee9a607f71914d
+      internalID: 2070239643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_54
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8947d6158b1c81a4d8da2e27e996bfda
+      internalID: -640298953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_55
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d44fe25b915c9d4a80a614c32cf725c
+      internalID: 2146224209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_56
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa4d18ff305c67d4b8e4d2372b6b1dcc
+      internalID: 644714844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_57
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac440425392b19f42b031576df48346d
+      internalID: 1372475038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_58
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d05addfaa9eb0aa4695a3a3819e74717
+      internalID: -2053820388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_59
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4abadf75969e06548904bb7dd4f24604
+      internalID: -1191983936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_60
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b31cf68bfefee44b8d7fdce8eae3bfa
+      internalID: -1843891876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_61
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c245c9885ee4ddc469bcda2f88326cab
+      internalID: -1747776001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_62
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d1c0f86a060b04faf4fb4a5d27324a
+      internalID: 1068032811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_63
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df0bf94a74d4b2b4f89be76a1cda25bb
+      internalID: 196089396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_64
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 403
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3de261d86315524d93ca47497852e63
+      internalID: 1240718297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_65
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b821773446c117419b611be3c5ef36e
+      internalID: 1707669671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_66
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a235c51a2632464ab59a434c339fe6c
+      internalID: -371026735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_67
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 507bdb3a7c829064685d2dcb2b57b26d
+      internalID: -2130003558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_68
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e72ef8cdfecb6a74e8ed25b73aac1875
+      internalID: -1506217316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_69
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba22529b3ef2cc64eaa1c73ba761785d
+      internalID: -712497360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_70
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb41614565cd45f4181c83898739755b
+      internalID: -933535601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_71
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38f8a6edadaf1ed449227ff6360298b6
+      internalID: -1459481718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_72
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c309146df736c4469328b7b1a4328be
+      internalID: -290609485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_73
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bcfb61f9e912384290d493a98623e30
+      internalID: -2141193686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_74
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d46ddac801f9e1f4282a1e2dd324f9ad
+      internalID: -558379706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_75
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb1839949087d794cb957eff4a5666d3
+      internalID: -779743491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_76
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e9fe1d458c909545b2544cd4bb5f3b2
+      internalID: -1614123290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_77
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 378
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12904ce18e1deac47be4143bb7575229
+      internalID: 2125397701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_78
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e459f0d6a7bece4b94cec66662ec2b0
+      internalID: 440281254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_79
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29cba1f1485b45548a581cd17c645437
+      internalID: 1025208673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_80
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 318bb731527bba949bdec0ae62e5592b
+      internalID: 346642897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_81
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bd4fc462627c974e8f2c200a09aad34
+      internalID: -368822791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_82
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41e7f81ebc62a1b4cb94cea7f301a8a4
+      internalID: 993649932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_83
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fe72c7a225aefc43a00cf62ba5e096c
+      internalID: 175305907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_84
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05203d7b84bbb514384d6653173cede7
+      internalID: 503186766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_85
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f1ebe3e887a947408e4b9c8f69518a4
+      internalID: 1188811282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_86
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe7a5eb42e5f414492d824b8c4c3ab5
+      internalID: -1747174751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_87
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb23f01e47a03e64d8d6c71242167594
+      internalID: 1514043066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_88
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81effe14abf2ade499dbdf96d9042e34
+      internalID: 372630586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_89
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ceb1d137f1fed4e8c1b9e3e896a000
+      internalID: 451000822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_90
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 353
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 067c90ca9b3d55f45bfa6ab9f7fea35b
+      internalID: -157951345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_91
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93dcb0b6d974c2247ab505a484a34257
+      internalID: -45725445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_92
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1035077c2db514745a42b5107501784a
+      internalID: 1269904169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_93
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bd6c1b9258409a49b8500fb625e34ad
+      internalID: 803426649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_94
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ef7b2a57b0f62747be4ccda65956fd8
+      internalID: 652621690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_95
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54df92d3992675146931dbbc0fffec73
+      internalID: -1227426138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_96
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b92e64fe49697594db555241670932e8
+      internalID: 1786247100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_97
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84d1e02b651540e45ab9bbeaf8f59c45
+      internalID: -967735448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_98
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bd2043e830d91b4e9fe4328c9fcadc5
+      internalID: -60725819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_99
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e143484c2c577d94e985f8780f2b145a
+      internalID: 1095681042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_100
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1af5f4743f02e8544b8dae2517af059c
+      internalID: -1015612485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_101
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5de9809470f46d44cb75843f7993bf19
+      internalID: -1230415635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_102
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c25fb9fa7c9fb47a0ba0800ca4bb61
+      internalID: -39183580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_103
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 328
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c4bba7d3bcc6a14c99194629adc69a1
+      internalID: 1760072910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_104
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c19481777ef29d045b265b1d96b53eb0
+      internalID: 868117147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_105
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3906c1f400810b44a8b26378f1e31f6
+      internalID: 1844680923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_106
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d08b41244edb544d963cbd61ba3f147
+      internalID: -1935620563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_107
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bed8e56f5da064459df726e69cee8f5
+      internalID: 1194274018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_108
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1175797492c60a42873ca524d09043c
+      internalID: 1657007260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_109
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6052dd1475f7a3d44b648d7dca8dacc3
+      internalID: -2096319343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_110
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c9100d937192748b3cf740622eefd3
+      internalID: 888004278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_111
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fcb53cb7c9ccb54ebca6421a38c735c
+      internalID: 2038370227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_112
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba7f855ad96137e4abe1a62c6e315c07
+      internalID: 666211094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_113
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c24bc48ed3f2ec24aa0fca17ceea5a20
+      internalID: 507025047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_114
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bb8ad58c481f3b4a9b0902d3d4d7eeb
+      internalID: 844363129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_115
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70fcbb5cf667f654e8d6bb2e9e474f1f
+      internalID: 438071883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_116
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 303
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 902746967c81cfb48ad77022b6c18f91
+      internalID: 104063441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_117
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e92c7a8614118b84dbbb081174ea7006
+      internalID: -1624774103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_118
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 578e350d8a8a1194aa25a31b658dc593
+      internalID: -1901803595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_119
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a999463ace4764546a2b0af5a9e2b34a
+      internalID: 1806259482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_120
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 689c379d553c1254087e3c48a12fd424
+      internalID: 443590601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_121
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9f8964420e300d4494f24d7292a8293
+      internalID: -1517922341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_122
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bbe4f8162811304abba01bf4350d2d6
+      internalID: -19908844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_123
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36407c35727e1eb41b31907b41dafd80
+      internalID: 1933736137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_124
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3603ffbb2fd3f78458a3f5e9b5002a96
+      internalID: -481689281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_125
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5e37502dc6644b42917623d73ac622e
+      internalID: -146016695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_126
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e655bbff7c1abe448b9ac741907a2ac
+      internalID: 811053311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_127
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd5e30d0a0ad0584bb65b28f1b074b58
+      internalID: 78041952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_128
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaf9156bb2f6b634187069105328b149
+      internalID: -1992628019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_129
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 278
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c78f7c0eb55df54d98b5e313b728d40
+      internalID: -173856027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_130
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92eb38cd9c4cc2648a31199a7382fbd4
+      internalID: 331261443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_131
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c3b04fb41addfb4a98d24a270864cd0
+      internalID: 958657019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_132
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66e2d23a72d0caa459e63312c6ef389d
+      internalID: 363576972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_133
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e62fbaa11ec0784eb0fe22d3c5be35c
+      internalID: 1998992734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_134
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 452d0d132959b5c438b8ed80b9b9e7ce
+      internalID: -72149854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_135
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b0ec916175da9e4e9d5741d9d5cef43
+      internalID: -39570188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_136
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e17b86ac4d575a24296d95f89e348af4
+      internalID: 850838961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_137
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3535643253288f3478bd39b21b8673e6
+      internalID: 1391702344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_138
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ba9dde31fd0e3e49a17f4333f495273
+      internalID: 850818923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_139
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a291c23d3b6b70499eef889e403ff44
+      internalID: -1542944877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_140
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77d0cd764f74b6e4b864e805955ad572
+      internalID: 1077558081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_141
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 976fc1eec0b320241ba5311d51be115d
+      internalID: 1300290369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_142
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 253
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eab97f551f21c0c469cef1e372034c78
+      internalID: 867325358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_143
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7eac39abda68304984f65f27e9814d7
+      internalID: 1732829712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_144
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8624ccc68dabe3b4397e7ec768c6425f
+      internalID: -210300447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_145
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e70e42f40c53784ca72f4fdbcc4542d
+      internalID: 61310404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_146
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a04dcdf48041f047a97943c5e5d40d5
+      internalID: -1174507355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_147
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4d7966bbc9e1b645b109c765ec0dbb2
+      internalID: -21355928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_148
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41507b40857176c4eb6856f2cc08d2bc
+      internalID: 1361882662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_149
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4fce7cf7ed041e47914ef91c4437e87
+      internalID: 1754954034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_150
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 723afdfbd4f179b469bd7c54aba3b59c
+      internalID: -453809998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_151
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10933d5bf0ee3f94c997d3e8022b5596
+      internalID: 1285915502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_152
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d52f12fd554a8b948876d6cc19912967
+      internalID: -800274955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_153
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b90ed60fb3fac8441a5845041c081429
+      internalID: 466102128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_154
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb0253346bb007d488a7052c77dbad38
+      internalID: -1606747633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_155
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 228
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 996916e08d5f62047834441e5d85410a
+      internalID: -1467120845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_156
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a54bd2f6888d4934682ac6e5e99c0678
+      internalID: -617911206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_157
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0bd42b0c93393447a4127e2781d08e3
+      internalID: 1817170839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_158
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9d0a69c752f97b418610b98afc3cf19
+      internalID: 1130143889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_159
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb20c2b34db488449bebd9daac8d01d2
+      internalID: 658958237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_160
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7399882dae2644b438a88fae32a9d5c2
+      internalID: -272253835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_161
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 882b65575b085e54b99955a896cb63a0
+      internalID: -745185197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_162
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f3d5f4d155e2204fb4906870bd27ed0
+      internalID: 1410945050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_163
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66e7361b5b3a58f4b8dc52e8c31c067e
+      internalID: -1417086984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_164
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1659d1871a9aee40831c3139111910b
+      internalID: -555569900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_165
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509508edaa0be744183086afde0f6802
+      internalID: 1168688251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_166
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7229fc2abcc79746ac4c3654176e606
+      internalID: -2142202142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_167
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 217c06492bb385e43904841629f92774
+      internalID: 1817261821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_168
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 203
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6fef5767eef411408ebab679e3be34a
+      internalID: 1658812449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_169
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5121fb2a0ca990145afc3b7c717d5a97
+      internalID: -689133617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_170
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12b48d7cbb004764181d6ffcf5287b5e
+      internalID: -1504484020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_171
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1fdb5beb6243d449f6a60697cb293a
+      internalID: -296913111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_172
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 401b63bbac16a4c40805771fb8ba1eb0
+      internalID: -1100743003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_173
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eeefc1b90893814dbf52aa933176027
+      internalID: -651181379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_174
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0af2f4cceb4b81439d39e735ff9ec47
+      internalID: -726833211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_175
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd148c16b024f5245932e0fa6735ce7b
+      internalID: -1870502939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_176
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8faba210a946fc4f8227500c22af0ff
+      internalID: 1584803741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_177
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbed9e88d5aed4d469d09b762ab03723
+      internalID: -1687024083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_178
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76a3a82a8d94564583e0ab23fbaaaf8
+      internalID: -104429191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_179
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9f1b547d38439c47a54f93d54974e49
+      internalID: 1576591474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_180
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9cc7d40915a47c4eb2c6d9a2e6bf608
+      internalID: -478159762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_181
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 178
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81346b332ea5c8c47b8df264020cb18f
+      internalID: -2048489535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_182
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 004de2b0fb9d17041918e6ef2a5c5117
+      internalID: 1094311576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_183
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf76994921b24f74e93f0fab28e57f50
+      internalID: -1600987782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_184
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac7f4a949e333c34a8d757784ac871b4
+      internalID: 1758517317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_185
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcf1a453d160cf94caf86c85315e737f
+      internalID: 872203323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_186
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3978571545340704bb72e861c983f2c8
+      internalID: -1806945584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_187
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c1567bfe93b3c141be07c4ca60c29ae
+      internalID: 1642703342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_188
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97c6ffe46547dca459073a2cd42de33a
+      internalID: 1021549335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_189
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2146dada3f33da4abd10b2503f8af4c
+      internalID: 2098748244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_190
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e070f8b38186188448b68c7b1a31add3
+      internalID: -673954165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_191
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f14397cb819b8a4ea214a25a7b95715
+      internalID: 2000838697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_192
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b123370dc077f554f83dc33ca2b95e21
+      internalID: -1549697422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_193
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dea292d54b3c8d4e8c4a251c76efb3e
+      internalID: 2060317871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_194
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 153
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b57dbf79dd5f7e64283fdab177e17d4a
+      internalID: 230811663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_195
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76535af60f6dd0d4ab15f55c5fae334d
+      internalID: 296130564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_196
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d019abaed87262248bac182ecb0caca1
+      internalID: -395687104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_197
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32be78aa149c9d44f8afa9bc2ff6bf59
+      internalID: -177573441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_198
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 863f2bf8d22fd90419be95041c032d2e
+      internalID: -509310031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_199
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78d79a73d3822354088102a3beced4a6
+      internalID: 508313917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_200
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ab9ee00afebec41ad1b62b09094fd6
+      internalID: -1757765719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_201
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4482f8f081e8870459b01cbaadafecfc
+      internalID: 1317354639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_202
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 230f52f2715d73242ab5adfb5b3ab169
+      internalID: -1089974230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_203
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72b198c2213ba7849880b8cd5d2723eb
+      internalID: -1303627143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_204
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90442baff14c5e241a169a1b0b6bac0d
+      internalID: -400793769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_205
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a1e430038c3418448bf8721a8fc0181
+      internalID: 1886491879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_206
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dae03e7fb89cfd439d8a5f5ce60d375
+      internalID: -939569162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_207
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 128
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adab65ead36fce441ae490d882af2b49
+      internalID: -1041651598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_208
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 393f0a157bb21b341bfdf2b58ecef6ee
+      internalID: 376038485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_209
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ccde1020e9d63549ba9090ec61db8a3
+      internalID: 851020054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_210
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68dfefb28401d664d975f258c1c986a2
+      internalID: -11391829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_211
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deca06edda740a344b554a129a92c0ec
+      internalID: 1324116809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_212
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 487f01db334d1ee41a1479365f791d60
+      internalID: -1310425273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_213
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb68f53ddb395804a9315f1730001df1
+      internalID: -37325310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_214
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b48e7cbb825f9634abeff1b7d80a4412
+      internalID: -435420416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_215
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f39ca97bd401bed4596175a47339df28
+      internalID: -877237152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_216
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0b18329512394f42aa3c2d378938d39
+      internalID: 1923446199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_217
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc15be422a08ef41895b578d40cc66c
+      internalID: -1228767027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_218
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37485d583e7d4264aa6eb5ebae77a5c2
+      internalID: -181546532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_219
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d54b9ee1db54ce24a9b85d13f3ada7d5
+      internalID: -885998743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_220
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 103
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4be4c542161cbc1479c5f798c4ade433
+      internalID: -617767470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_221
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c728ac995159a843b0f585f1a97ae4b
+      internalID: 408434352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_222
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf202b7e38870e41ba8abb642e5fe9d
+      internalID: -352785868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_223
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 253b5cd456273fc409f631d285b6ab2a
+      internalID: 1901289775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_224
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05dd110024c543a42b46324917382f34
+      internalID: 1941559497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_225
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf06a65305e7b064daad470a9288c3e0
+      internalID: 1272181023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_226
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c11c813135c7a4b907208aa6d171e7
+      internalID: -520355513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_227
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a23f890cd63072442a17b6bb56b2fdac
+      internalID: 1482297416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_228
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61f53a98c59e226408fd94c318a207d5
+      internalID: -1296903789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_229
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0c7458f19a6e7b4b9cd732eff076f10
+      internalID: -1774586209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_230
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c137f83b545ed7d4a954a527df9b0d14
+      internalID: -38669378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_231
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e48af82f64b2d2840a39102662eaa7ea
+      internalID: 1738479158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_232
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba12da7c575d1dd4580dec033bb9b98d
+      internalID: 1418454552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_233
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 78
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d58d5bf5ae1221e489afbea47fb6086c
+      internalID: 2027165332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_234
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a37f9e4427f704bbc97101c22984b9
+      internalID: 79187566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_235
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bc3ac1467cd3ec4b955f14fb77e0cb2
+      internalID: 1456335366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_236
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 726bc5710f1445946a757d94cd2bf8b5
+      internalID: -1848541623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_237
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46e26edac14c1ec4aaf25ec7a32880c1
+      internalID: -641952544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_238
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ce20bbd6aacb184e8a982b0db45fcae
+      internalID: 28801498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_239
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 915b90511b88d1e4387c9c7fec59aeff
+      internalID: -90277515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_240
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd6ad6ff510c10c4a929b9a0cc40162f
+      internalID: 1774358719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_241
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbf646768f164cb40a6d2461c97472f7
+      internalID: 1812248053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_242
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 504c2595dec0c534196eb2ecd4497eb8
+      internalID: -1609452284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_243
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3375542ac56d314a970881fa75ce7ea
+      internalID: 1030755838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_244
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3dff958ee309e040966adfdf48e7e4d
+      internalID: 962231063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_245
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a13994b78d335ab448a01bd462d87376
+      internalID: -1439593752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_246
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 53
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f5841467b2bdf14280fbd64922ac0b4
+      internalID: -1058071740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_247
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb90d67b37f123542990372b9fe1ad96
+      internalID: -322541105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_248
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f40853fa20df22d4e8f8340a3f07a1ff
+      internalID: 1967290324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_249
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8baf1e9b418512d4781e4d44f9f67859
+      internalID: -801360512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_250
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18887a7b546b83f42b4f0da2bcba25ea
+      internalID: 151975577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_251
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36f791edd49851c49a570a4ae199c7fd
+      internalID: 1747105393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_252
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aac9f58614e58f49bd624361b5eb941
+      internalID: 721733616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_253
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ca666383e6306d4c8140b42582b5551
+      internalID: 1191290717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_254
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b876f81ac31da6248b590dc2afa65209
+      internalID: -295078119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_255
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5d901d245285314d9d1f307eed2703f
+      internalID: -1711699872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_256
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6069d97ef89e75b4fb2049cca4a5b37e
+      internalID: -1178016768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_257
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33f8aca1215bfaa42b20a4282f87441e
+      internalID: -1906783579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_258
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fce6a0402a2495448944079837f44e07
+      internalID: -840890558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_259
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 28
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f8ab696c1be79742b413dda0d17d2bd
+      internalID: 1533324041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_260
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a149f20a68d76d488618cb9f9172679
+      internalID: -537490098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_261
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 934df1019f11eb64f83b7c5ee49127c4
+      internalID: 282900425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_262
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fe10be030fb22f429a695da2a90318a
+      internalID: -646207911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_263
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5192ff887d4cc034a9aacbfc91af3dd8
+      internalID: 1820998685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_264
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e00b6fe30a88d584289ee6cdd2c3f2a5
+      internalID: 725129153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_265
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbc7edcc0c5e8b5419111c44aefc4f86
+      internalID: 1188520784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_266
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c641ced8754b94a9ded2e11464e5c9
+      internalID: 2055825187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_267
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df4a26eb3e00924478ccb98695717f90
+      internalID: -1302860632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_268
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93f1aa2cdfd4c94d9de193645c5628e
+      internalID: -1251818216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_269
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1de55e9316cfd5a45a1adfed1bc7de32
+      internalID: 2040561892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_270
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6260f24b731f5f94497e80cb0238b1ff
+      internalID: -2020964483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_271
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f12e52cc3e4f06d4b832b5b4e4cd443a
+      internalID: -880526671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon assets NPC 4_272
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 3
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d40e8136f4da54848b3e6281e6c38506
+      internalID: -156273616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2041fb4638513384cb4b04929d33d080
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pokemon assets NPC 4_0: -3967444311440228403
+      pokemon assets NPC 4_1: 1454747167
+      pokemon assets NPC 4_10: -1876472542
+      pokemon assets NPC 4_100: -1015612485
+      pokemon assets NPC 4_101: -1230415635
+      pokemon assets NPC 4_102: -39183580
+      pokemon assets NPC 4_103: 1760072910
+      pokemon assets NPC 4_104: 868117147
+      pokemon assets NPC 4_105: 1844680923
+      pokemon assets NPC 4_106: -1935620563
+      pokemon assets NPC 4_107: 1194274018
+      pokemon assets NPC 4_108: 1657007260
+      pokemon assets NPC 4_109: -2096319343
+      pokemon assets NPC 4_11: 202157620
+      pokemon assets NPC 4_110: 888004278
+      pokemon assets NPC 4_111: 2038370227
+      pokemon assets NPC 4_112: 666211094
+      pokemon assets NPC 4_113: 507025047
+      pokemon assets NPC 4_114: 844363129
+      pokemon assets NPC 4_115: 438071883
+      pokemon assets NPC 4_116: 104063441
+      pokemon assets NPC 4_117: -1624774103
+      pokemon assets NPC 4_118: -1901803595
+      pokemon assets NPC 4_119: 1806259482
+      pokemon assets NPC 4_12: -820204228
+      pokemon assets NPC 4_120: 443590601
+      pokemon assets NPC 4_121: -1517922341
+      pokemon assets NPC 4_122: -19908844
+      pokemon assets NPC 4_123: 1933736137
+      pokemon assets NPC 4_124: -481689281
+      pokemon assets NPC 4_125: -146016695
+      pokemon assets NPC 4_126: 811053311
+      pokemon assets NPC 4_127: 78041952
+      pokemon assets NPC 4_128: -1992628019
+      pokemon assets NPC 4_129: -173856027
+      pokemon assets NPC 4_13: -1272884446
+      pokemon assets NPC 4_130: 331261443
+      pokemon assets NPC 4_131: 958657019
+      pokemon assets NPC 4_132: 363576972
+      pokemon assets NPC 4_133: 1998992734
+      pokemon assets NPC 4_134: -72149854
+      pokemon assets NPC 4_135: -39570188
+      pokemon assets NPC 4_136: 850838961
+      pokemon assets NPC 4_137: 1391702344
+      pokemon assets NPC 4_138: 850818923
+      pokemon assets NPC 4_139: -1542944877
+      pokemon assets NPC 4_14: 486496129
+      pokemon assets NPC 4_140: 1077558081
+      pokemon assets NPC 4_141: 1300290369
+      pokemon assets NPC 4_142: 867325358
+      pokemon assets NPC 4_143: 1732829712
+      pokemon assets NPC 4_144: -210300447
+      pokemon assets NPC 4_145: 61310404
+      pokemon assets NPC 4_146: -1174507355
+      pokemon assets NPC 4_147: -21355928
+      pokemon assets NPC 4_148: 1361882662
+      pokemon assets NPC 4_149: 1754954034
+      pokemon assets NPC 4_15: 1074073100
+      pokemon assets NPC 4_150: -453809998
+      pokemon assets NPC 4_151: 1285915502
+      pokemon assets NPC 4_152: -800274955
+      pokemon assets NPC 4_153: 466102128
+      pokemon assets NPC 4_154: -1606747633
+      pokemon assets NPC 4_155: -1467120845
+      pokemon assets NPC 4_156: -617911206
+      pokemon assets NPC 4_157: 1817170839
+      pokemon assets NPC 4_158: 1130143889
+      pokemon assets NPC 4_159: 658958237
+      pokemon assets NPC 4_16: 896612811
+      pokemon assets NPC 4_160: -272253835
+      pokemon assets NPC 4_161: -745185197
+      pokemon assets NPC 4_162: 1410945050
+      pokemon assets NPC 4_163: -1417086984
+      pokemon assets NPC 4_164: -555569900
+      pokemon assets NPC 4_165: 1168688251
+      pokemon assets NPC 4_166: -2142202142
+      pokemon assets NPC 4_167: 1817261821
+      pokemon assets NPC 4_168: 1658812449
+      pokemon assets NPC 4_169: -689133617
+      pokemon assets NPC 4_17: 1464980603
+      pokemon assets NPC 4_170: -1504484020
+      pokemon assets NPC 4_171: -296913111
+      pokemon assets NPC 4_172: -1100743003
+      pokemon assets NPC 4_173: -651181379
+      pokemon assets NPC 4_174: -726833211
+      pokemon assets NPC 4_175: -1870502939
+      pokemon assets NPC 4_176: 1584803741
+      pokemon assets NPC 4_177: -1687024083
+      pokemon assets NPC 4_178: -104429191
+      pokemon assets NPC 4_179: 1576591474
+      pokemon assets NPC 4_18: -939574710
+      pokemon assets NPC 4_180: -478159762
+      pokemon assets NPC 4_181: -2048489535
+      pokemon assets NPC 4_182: 1094311576
+      pokemon assets NPC 4_183: -1600987782
+      pokemon assets NPC 4_184: 1758517317
+      pokemon assets NPC 4_185: 872203323
+      pokemon assets NPC 4_186: -1806945584
+      pokemon assets NPC 4_187: 1642703342
+      pokemon assets NPC 4_188: 1021549335
+      pokemon assets NPC 4_189: 2098748244
+      pokemon assets NPC 4_19: 693000453
+      pokemon assets NPC 4_190: -673954165
+      pokemon assets NPC 4_191: 2000838697
+      pokemon assets NPC 4_192: -1549697422
+      pokemon assets NPC 4_193: 2060317871
+      pokemon assets NPC 4_194: 230811663
+      pokemon assets NPC 4_195: 296130564
+      pokemon assets NPC 4_196: -395687104
+      pokemon assets NPC 4_197: -177573441
+      pokemon assets NPC 4_198: -509310031
+      pokemon assets NPC 4_199: 508313917
+      pokemon assets NPC 4_2: 431940791
+      pokemon assets NPC 4_20: 1305548353
+      pokemon assets NPC 4_200: -1757765719
+      pokemon assets NPC 4_201: 1317354639
+      pokemon assets NPC 4_202: -1089974230
+      pokemon assets NPC 4_203: -1303627143
+      pokemon assets NPC 4_204: -400793769
+      pokemon assets NPC 4_205: 1886491879
+      pokemon assets NPC 4_206: -939569162
+      pokemon assets NPC 4_207: -1041651598
+      pokemon assets NPC 4_208: 376038485
+      pokemon assets NPC 4_209: 851020054
+      pokemon assets NPC 4_21: -996569302
+      pokemon assets NPC 4_210: -11391829
+      pokemon assets NPC 4_211: 1324116809
+      pokemon assets NPC 4_212: -1310425273
+      pokemon assets NPC 4_213: -37325310
+      pokemon assets NPC 4_214: -435420416
+      pokemon assets NPC 4_215: -877237152
+      pokemon assets NPC 4_216: 1923446199
+      pokemon assets NPC 4_217: -1228767027
+      pokemon assets NPC 4_218: -181546532
+      pokemon assets NPC 4_219: -885998743
+      pokemon assets NPC 4_22: 976012677
+      pokemon assets NPC 4_220: -617767470
+      pokemon assets NPC 4_221: 408434352
+      pokemon assets NPC 4_222: -352785868
+      pokemon assets NPC 4_223: 1901289775
+      pokemon assets NPC 4_224: 1941559497
+      pokemon assets NPC 4_225: 1272181023
+      pokemon assets NPC 4_226: -520355513
+      pokemon assets NPC 4_227: 1482297416
+      pokemon assets NPC 4_228: -1296903789
+      pokemon assets NPC 4_229: -1774586209
+      pokemon assets NPC 4_23: -1120561086
+      pokemon assets NPC 4_230: -38669378
+      pokemon assets NPC 4_231: 1738479158
+      pokemon assets NPC 4_232: 1418454552
+      pokemon assets NPC 4_233: 2027165332
+      pokemon assets NPC 4_234: 79187566
+      pokemon assets NPC 4_235: 1456335366
+      pokemon assets NPC 4_236: -1848541623
+      pokemon assets NPC 4_237: -641952544
+      pokemon assets NPC 4_238: 28801498
+      pokemon assets NPC 4_239: -90277515
+      pokemon assets NPC 4_24: 1473625836
+      pokemon assets NPC 4_240: 1774358719
+      pokemon assets NPC 4_241: 1812248053
+      pokemon assets NPC 4_242: -1609452284
+      pokemon assets NPC 4_243: 1030755838
+      pokemon assets NPC 4_244: 962231063
+      pokemon assets NPC 4_245: -1439593752
+      pokemon assets NPC 4_246: -1058071740
+      pokemon assets NPC 4_247: -322541105
+      pokemon assets NPC 4_248: 1967290324
+      pokemon assets NPC 4_249: -801360512
+      pokemon assets NPC 4_25: 445131400
+      pokemon assets NPC 4_250: 151975577
+      pokemon assets NPC 4_251: 1747105393
+      pokemon assets NPC 4_252: 721733616
+      pokemon assets NPC 4_253: 1191290717
+      pokemon assets NPC 4_254: -295078119
+      pokemon assets NPC 4_255: -1711699872
+      pokemon assets NPC 4_256: -1178016768
+      pokemon assets NPC 4_257: -1906783579
+      pokemon assets NPC 4_258: -840890558
+      pokemon assets NPC 4_259: 1533324041
+      pokemon assets NPC 4_26: -1114484746
+      pokemon assets NPC 4_260: -537490098
+      pokemon assets NPC 4_261: 282900425
+      pokemon assets NPC 4_262: -646207911
+      pokemon assets NPC 4_263: 1820998685
+      pokemon assets NPC 4_264: 725129153
+      pokemon assets NPC 4_265: 1188520784
+      pokemon assets NPC 4_266: 2055825187
+      pokemon assets NPC 4_267: -1302860632
+      pokemon assets NPC 4_268: -1251818216
+      pokemon assets NPC 4_269: 2040561892
+      pokemon assets NPC 4_27: 1460853060
+      pokemon assets NPC 4_270: -2020964483
+      pokemon assets NPC 4_271: -880526671
+      pokemon assets NPC 4_272: -156273616
+      pokemon assets NPC 4_28: -953424390
+      pokemon assets NPC 4_29: 1464198767
+      pokemon assets NPC 4_3: 338361647
+      pokemon assets NPC 4_30: -2136124933
+      pokemon assets NPC 4_31: 122406559
+      pokemon assets NPC 4_32: 18289561
+      pokemon assets NPC 4_33: 1338341512
+      pokemon assets NPC 4_34: 2127998145
+      pokemon assets NPC 4_35: 1740749307
+      pokemon assets NPC 4_36: -60715916
+      pokemon assets NPC 4_37: -91866415
+      pokemon assets NPC 4_38: -1349828337
+      pokemon assets NPC 4_39: -2100619625
+      pokemon assets NPC 4_4: -1792553526
+      pokemon assets NPC 4_40: 1025023575
+      pokemon assets NPC 4_41: 1135422948
+      pokemon assets NPC 4_42: -1052770136
+      pokemon assets NPC 4_43: 1331211466
+      pokemon assets NPC 4_44: 1995775935
+      pokemon assets NPC 4_45: 1177087759
+      pokemon assets NPC 4_46: -1239678114
+      pokemon assets NPC 4_47: 1657093
+      pokemon assets NPC 4_48: -135176301
+      pokemon assets NPC 4_49: -1995193098
+      pokemon assets NPC 4_5: -490230280
+      pokemon assets NPC 4_50: -1741445651
+      pokemon assets NPC 4_51: -1180469472
+      pokemon assets NPC 4_52: 129296905
+      pokemon assets NPC 4_53: 2070239643
+      pokemon assets NPC 4_54: -640298953
+      pokemon assets NPC 4_55: 2146224209
+      pokemon assets NPC 4_56: 644714844
+      pokemon assets NPC 4_57: 1372475038
+      pokemon assets NPC 4_58: -2053820388
+      pokemon assets NPC 4_59: -1191983936
+      pokemon assets NPC 4_6: 29007524
+      pokemon assets NPC 4_60: -1843891876
+      pokemon assets NPC 4_61: -1747776001
+      pokemon assets NPC 4_62: 1068032811
+      pokemon assets NPC 4_63: 196089396
+      pokemon assets NPC 4_64: 1240718297
+      pokemon assets NPC 4_65: 1707669671
+      pokemon assets NPC 4_66: -371026735
+      pokemon assets NPC 4_67: -2130003558
+      pokemon assets NPC 4_68: -1506217316
+      pokemon assets NPC 4_69: -712497360
+      pokemon assets NPC 4_7: 230831274
+      pokemon assets NPC 4_70: -933535601
+      pokemon assets NPC 4_71: -1459481718
+      pokemon assets NPC 4_72: -290609485
+      pokemon assets NPC 4_73: -2141193686
+      pokemon assets NPC 4_74: -558379706
+      pokemon assets NPC 4_75: -779743491
+      pokemon assets NPC 4_76: -1614123290
+      pokemon assets NPC 4_77: 2125397701
+      pokemon assets NPC 4_78: 440281254
+      pokemon assets NPC 4_79: 1025208673
+      pokemon assets NPC 4_8: -1911042303
+      pokemon assets NPC 4_80: 346642897
+      pokemon assets NPC 4_81: -368822791
+      pokemon assets NPC 4_82: 993649932
+      pokemon assets NPC 4_83: 175305907
+      pokemon assets NPC 4_84: 503186766
+      pokemon assets NPC 4_85: 1188811282
+      pokemon assets NPC 4_86: -1747174751
+      pokemon assets NPC 4_87: 1514043066
+      pokemon assets NPC 4_88: 372630586
+      pokemon assets NPC 4_89: 451000822
+      pokemon assets NPC 4_9: -2110992386
+      pokemon assets NPC 4_90: -157951345
+      pokemon assets NPC 4_91: -45725445
+      pokemon assets NPC 4_92: 1269904169
+      pokemon assets NPC 4_93: 803426649
+      pokemon assets NPC 4_94: 652621690
+      pokemon assets NPC 4_95: -1227426138
+      pokemon assets NPC 4_96: 1786247100
+      pokemon assets NPC 4_97: -967735448
+      pokemon assets NPC 4_98: -60725819
+      pokemon assets NPC 4_99: 1095681042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

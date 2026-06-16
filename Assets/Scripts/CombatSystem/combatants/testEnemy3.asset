@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29fae9d2f27a79146be107806d736f36, type: 3}
+  m_Name: testEnemy3
+  m_EditorClassIdentifier: 
+  combatantName: Super Bad
+  moveList:
+  - {fileID: 11400000, guid: fbc1323eb7a940e4ea812bb0bcbfb74f, type: 2}
+  - {fileID: 11400000, guid: 81fbee356ac9efc4b97907153318dc7d, type: 2}
+  - {fileID: 11400000, guid: 9969f132f5cab5f4dba1f878b33f2ad9, type: 2}
+  - {fileID: 11400000, guid: 7dc2d7a003b9f4140ba4b065eff9712f, type: 2}
+  onFriendlyTeam: 0
+  health: 12
+  maxHealth: 12
+  fixedTurnOrder: 0
+  sprite: {fileID: -2094949107, guid: 4e80af66697695b4798a079c1a548bcc, type: 3}
+  attributeList: 
