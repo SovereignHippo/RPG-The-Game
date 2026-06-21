@@ -15,4 +15,4 @@ MonoBehaviour:
   displayName: Karate Chop
   numberOfTargets: 2
   isForFriends: 0
-  damage: 3
+  baseDamage: 3

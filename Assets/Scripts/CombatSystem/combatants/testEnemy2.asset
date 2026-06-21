@@ -14,13 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   combatantName: Bad Guy 2
   moveList:
-  - {fileID: 11400000, guid: fbc1323eb7a940e4ea812bb0bcbfb74f, type: 2}
+  - {fileID: 11400000, guid: 4f2bde179c1126b48bca9efbd73868f4, type: 2}
   - {fileID: 11400000, guid: 81fbee356ac9efc4b97907153318dc7d, type: 2}
   - {fileID: 11400000, guid: 9969f132f5cab5f4dba1f878b33f2ad9, type: 2}
   - {fileID: 11400000, guid: 7dc2d7a003b9f4140ba4b065eff9712f, type: 2}
   onFriendlyTeam: 0
-  health: 10
+  health: 4
   maxHealth: 10
   fixedTurnOrder: 0
   sprite: {fileID: -2081764703, guid: 4e80af66697695b4798a079c1a548bcc, type: 3}
   attributeList: 
+  currentEffects: []

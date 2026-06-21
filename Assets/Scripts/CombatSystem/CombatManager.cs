@@ -201,6 +201,8 @@ public class CombatManager : MonoBehaviour
         //Make sure all enemys have full health
         ResetEnemyHealth();
 
+        ClearAllEffects(); //clear all effects before the fight
+
         //Start Combat
         OnStartCombat?.Invoke(); //will begin to call HandleUpdate every Frame
         StartCoroutine(HandleUpdate());
@@ -227,6 +229,8 @@ public class CombatManager : MonoBehaviour
 
     private void EndCombat()
     {
+
+        ClearAllEffects(); //clear all effects after the fight
 
         //Reset Canvas
         canvas.gameObject.SetActive(false);
@@ -406,5 +410,13 @@ public class CombatManager : MonoBehaviour
         
 
         
+    }
+
+    private void ClearAllEffects()
+    {
+        for (int i = 0; i < combatantsList.Count; i++)//clear all effects for all combatnats 
+        {
+            combatantsList[i].ClearAllEffects();
+        }
     }
 }

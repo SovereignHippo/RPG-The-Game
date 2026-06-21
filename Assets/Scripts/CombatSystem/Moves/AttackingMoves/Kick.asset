@@ -15,4 +15,4 @@ MonoBehaviour:
   displayName: Kick
   numberOfTargets: 1
   isForFriends: 0
-  damage: 5
+  baseDamage: 5

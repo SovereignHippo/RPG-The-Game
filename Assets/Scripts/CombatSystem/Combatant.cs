@@ -23,11 +23,13 @@ public class Combatant : ScriptableObject
     private float attackAnimationDistance = 30, attackAnimationSpeed = 400;
     public List<int> attributeList;
 
+    public List<Effects> currentEffects = new List<Effects>();
+
 
     //Currently all enemys must be unique since they all need a data object
 
-    
-    public IEnumerator TakeDamage(int damage)
+
+    public IEnumerator TakeDamage(float damage)
     {
         if(damage < 0)//negative damage is healing
         {
@@ -45,7 +47,6 @@ public class Combatant : ScriptableObject
                 message = $"{combatantName} recieved {Math.Abs(damage)} healing";
             }
 
-            
 
             yield return PlayTakeDamageAnimation();
             instance.GetComponentInChildren<UnityEngine.UI.Slider>().value = (health / maxHealth);
@@ -63,6 +64,8 @@ public class Combatant : ScriptableObject
             yield break;
         }
 
+        //non negative damage is just damage
+
         if (isDead)
         {
             yield return PlayMessage($"{combatantName} is already dead");
@@ -70,6 +73,16 @@ public class Combatant : ScriptableObject
         }
 
         yield return PlayTakeDamageAnimation();
+
+        if (CheckForEffectByID(DataManager.effects.Defense.ID))//returns true if user has Defense
+        {
+            damage *= .5f; //take half damage
+        }
+
+        if (CheckForEffectByID(DataManager.effects.Vulnerable.ID))//returns true if user has Vulnerable
+        {
+            damage *= 2f; //take double damage
+        }
 
         health -= damage;
 
@@ -115,7 +128,21 @@ public class Combatant : ScriptableObject
 
     public virtual IEnumerator Attack(List<Combatant> players, List<Combatant> enemys)
     {
-        Debug.Log("Wrong Attck was called");
+        
+        
+        for (int i = 0; i < currentEffects.Count; i++)
+        {
+            
+            if (currentEffects[i].IsReadyToBeDeleted())//check which effects need removing, also lowers their turn counter
+            {
+               
+                currentEffects.RemoveAt(i);
+                i--;
+            }
+            currentEffects[i].PerTurnEvent(this);
+        }
+
+        
 
         yield return null;
     }
@@ -197,5 +224,57 @@ public class Combatant : ScriptableObject
         } while (framCount < 30);
 
         img.color = orginColor;
+    }
+
+    public void AddEffect(Effects effect)
+    {
+
+        for (int i = 0; i < currentEffects.Count; i++)
+        {
+            if (currentEffects[i].ID == effect.ID)
+            {
+                currentEffects[i].turnsLeft = effect.turnsLeft; //if the effect is already applied reset its turn time
+                return;
+            }
+            
+        }
+        currentEffects.Add(effect);
+        currentEffects[currentEffects.Count - 1].AddEffect(this);
+        
+    }
+
+    public bool CheckForEffectByID(int id)
+    {
+        for(int i = 0; i < currentEffects.Count; i++)
+        {
+            if (currentEffects[i].ID == id)
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    public void ClearAllEffects()
+    {
+        for(int i = 0; i < currentEffects.Count; ++i)
+        {
+            currentEffects[i].EndEffects();
+        }
+
+        currentEffects.Clear();
+    }
+
+    public bool CheckForAttribute(int attributeNumber)
+    {
+        if (attributeList.Contains(attributeNumber))
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
     }
 }

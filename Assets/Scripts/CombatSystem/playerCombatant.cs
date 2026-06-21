@@ -10,7 +10,9 @@ public class playerCombatant : Combatant
 
     public override IEnumerator Attack(List<Combatant> players, List<Combatant> enemys)
     {
-        yield return new WaitForEndOfFrame();
+        yield return null; //1 frame buffer
+
+        
 
         int moveIndex = 0;
 
@@ -208,9 +210,9 @@ public class playerCombatant : Combatant
             yield return PlayAttackAnimation();
             yield return moveList[moveIndex].Attack(enemysToAttack, this);
 
+        yield return base.Attack(players, enemys);//handles effects
 
-
-            yield return new WaitForSeconds(1);
+        yield return new WaitForSeconds(1);
 
 
 

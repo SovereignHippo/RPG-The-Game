@@ -14,13 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   combatantName: Tristan
   moveList:
-  - {fileID: 11400000, guid: fbc1323eb7a940e4ea812bb0bcbfb74f, type: 2}
+  - {fileID: 11400000, guid: 23cbf11c043e70540b5a977ef245401a, type: 2}
   - {fileID: 11400000, guid: 81fbee356ac9efc4b97907153318dc7d, type: 2}
   - {fileID: 11400000, guid: 9969f132f5cab5f4dba1f878b33f2ad9, type: 2}
-  - {fileID: 11400000, guid: 7dc2d7a003b9f4140ba4b065eff9712f, type: 2}
+  - {fileID: 11400000, guid: 4f2bde179c1126b48bca9efbd73868f4, type: 2}
   onFriendlyTeam: 1
-  health: 10
+  health: 2
   maxHealth: 10
   fixedTurnOrder: 1
   sprite: {fileID: -1888535024, guid: 72931327d3cbe074e9c254182d1100a3, type: 3}
   attributeList: 
+  currentEffects: []

@@ -8,13 +8,15 @@ public class enemyCombatant : Combatant
 {
     public override IEnumerator Attack(List<Combatant> players, List<Combatant> enemys)
     {
+
+        yield return null;// 1 fram buffer
+
         
+
         yield return RandomAttack(players, enemys);
 
+        yield return base.Attack(players, enemys);//handles effects after turn
 
-        
-
-       
     }
 
     public IEnumerator RandomAttack(List<Combatant> players, List<Combatant> enemys)

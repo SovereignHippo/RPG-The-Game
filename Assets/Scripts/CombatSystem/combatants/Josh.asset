@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   combatantName: Josh
   moveList:
-  - {fileID: 11400000, guid: fbc1323eb7a940e4ea812bb0bcbfb74f, type: 2}
+  - {fileID: 11400000, guid: 4f2bde179c1126b48bca9efbd73868f4, type: 2}
   - {fileID: 11400000, guid: 81fbee356ac9efc4b97907153318dc7d, type: 2}
-  - {fileID: 11400000, guid: 9969f132f5cab5f4dba1f878b33f2ad9, type: 2}
+  - {fileID: 11400000, guid: 3b4c1b8a7bf81bb428793d7b5bba1c17, type: 2}
   - {fileID: 11400000, guid: 7dc2d7a003b9f4140ba4b065eff9712f, type: 2}
   onFriendlyTeam: 1
   health: 10
@@ -24,3 +24,4 @@ MonoBehaviour:
   fixedTurnOrder: 0
   sprite: {fileID: 675927806, guid: 64338c95f3b3a5845bcc77e1559e700d, type: 3}
   attributeList: 
+  currentEffects: []

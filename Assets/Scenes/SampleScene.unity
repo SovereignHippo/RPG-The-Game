@@ -1108,19 +1108,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: feb5db4e29f895845ac6aaf2b730f227, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  ButtonA: 101
-  ButtonAAlt: 101
-  ButtonB: 114
-  ButtonBAlt: 114
-  ButtonRight: 100
-  ButtonRightAlt: 100
-  ButtonLeft: 97
-  ButtonLeftAlt: 97
-  ButtonDown: 115
-  ButtonDownAlt: 115
-  ButtonUp: 119
-  ButtonUpAlt: 119
-  BaseTextColor: {r: 0, g: 0, b: 0, a: 1}
 --- !u!1 &344804783
 GameObject:
   m_ObjectHideFlags: 0
